@@ -1,0 +1,167 @@
+[
+  {
+    "file": "public/images/originals/hero/chrome-curves.jpg",
+    "webp": "public/images/webp/hero/chrome-curves.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/a-black-and-white-photo-of-a-curved-object-0wFwSZn6I-I",
+    "creator": "Pawel Czerwinski",
+    "creatorUrl": "https://unsplash.com/@pawel_czerwinski",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "a black and white photo of a curved object",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/home/abstract-dark-curves.jpg",
+    "webp": "public/images/webp/home/abstract-dark-curves.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/a-black-abstract-background-with-curves-and-curves-uA6x_MXI_fE",
+    "creator": "Pawel Czerwinski",
+    "creatorUrl": "https://unsplash.com/@pawel_czerwinski",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "a black abstract background with curves and curves",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/home/code-editor.jpg",
+    "webp": "public/images/webp/home/code-editor.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/code-editor-displaying-react-source-code-mZnx9429i94",
+    "creator": "Juanjo Jaramillo",
+    "creatorUrl": "https://unsplash.com/@juanjodev02",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "code editor displaying react source code",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/home/ai-network-sphere.jpg",
+    "webp": "public/images/webp/home/ai-network-sphere.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/an-abstract-image-of-a-sphere-with-dots-and-lines-nGoCBxiaRO0",
+    "creator": "Growtika",
+    "creatorUrl": "https://unsplash.com/@growtika",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "an abstract image of a sphere with dots and lines",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/home/analytics-laptop.jpg",
+    "webp": "public/images/webp/home/analytics-laptop.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00",
+    "creator": "Luke Chesser",
+    "creatorUrl": "https://unsplash.com/@lukechesser",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "graphs of performance analytics on a laptop screen",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/about/whiteboard-diagram.jpg",
+    "webp": "public/images/webp/about/whiteboard-diagram.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/hand-drawing-a-diagram-on-a-whiteboard-ajTN690FnUg",
+    "creator": "Beatriz Cattel",
+    "creatorUrl": "https://unsplash.com/@bicattel",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "Hand drawing a diagram on a whiteboard",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/about/sticky-notes-planning.jpg",
+    "webp": "public/images/webp/about/sticky-notes-planning.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/person-working-on-blue-and-white-paper-on-board-qWwpHwip31M",
+    "creator": "Alvaro Reyes",
+    "creatorUrl": "https://unsplash.com/@alvarordesign",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "person working on blue and white paper on board",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/case-studies/field-service-phone.jpg",
+    "webp": "public/images/webp/case-studies/field-service-phone.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/electrician-installing-wiring-with-yellow-hardhat-_2AlIm-F6pw",
+    "creator": "Emmanuel Ikwuegbu",
+    "creatorUrl": "https://unsplash.com/@emmages",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "electrician installing wiring with yellow hardhat",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/case-studies/clinic-tablet.jpg",
+    "webp": "public/images/webp/case-studies/clinic-tablet.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/two-doctors-looking-at-a-tablet-together-2kopEHjST-g",
+    "creator": "Vitaly Gariev",
+    "creatorUrl": "https://unsplash.com/@silverkblack",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "Two doctors looking at a tablet together",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/case-studies/warehouse-shelving.jpg",
+    "webp": "public/images/webp/case-studies/warehouse-shelving.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/a-large-warehouse-filled-with-lots-of-shelves-h3pVxOIpnzk",
+    "creator": "Lance Chang",
+    "creatorUrl": "https://unsplash.com/@carmendis",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "a large warehouse filled with lots of shelves",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/case-studies/ecommerce-fulfillment.jpg",
+    "webp": "public/images/webp/case-studies/ecommerce-fulfillment.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/woman-checking-package-with-phone-near-laptop-and-boxes-k63Or81F8-M",
+    "creator": "Rifki Kurniawan",
+    "creatorUrl": "https://unsplash.com/@kurniawann",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "Woman checking package with phone near laptop and boxes",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/contact/desk-flatlay.jpg",
+    "webp": "public/images/webp/contact/desk-flatlay.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/turned-off-macbook-pro-beside-white-ceramic-mug-filled-with-coffee-aOC7TSLb1o8",
+    "creator": "Lauren Mancke",
+    "creatorUrl": "https://unsplash.com/@laurenmancke",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "turned off MacBook Pro beside white ceramic mug filled with coffee",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/process/wireframe-sketches.jpg",
+    "webp": "public/images/webp/process/wireframe-sketches.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/watercolor-wireframe-sketches-of-website-layouts-tZc3vjPCk-Q",
+    "creator": "Hal Gatewood",
+    "creatorUrl": "https://unsplash.com/@halacious",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "watercolor wireframe sketches of website layouts",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/process/paper-prototype.jpg",
+    "webp": "public/images/webp/process/paper-prototype.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/person-holding-pen-near-paper-sv8oOQaUb-o",
+    "creator": "Amélie Mourichon",
+    "creatorUrl": "https://unsplash.com/@amayli",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "person holding pen near paper",
+    "status": "temporary placeholder — replace with original brand asset"
+  },
+  {
+    "file": "public/images/originals/process/code-review-desk.jpg",
+    "webp": "public/images/webp/process/code-review-desk.webp",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/a-macbook-with-lines-of-code-on-its-screen-on-a-busy-desk-m_HRfLhgABo",
+    "creator": "Christopher Gower",
+    "creatorUrl": "https://unsplash.com/@cgower",
+    "license": "Unsplash License (free commercial use, no attribution required) — https://unsplash.com/license",
+    "description": "A MacBook with lines of code on its screen on a busy desk",
+    "status": "temporary placeholder — replace with original brand asset"
+  }
+]
